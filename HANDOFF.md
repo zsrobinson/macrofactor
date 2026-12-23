@@ -1,11 +1,17 @@
 # MacroFactor Integration — Handoff
 
+> **Retired.** This approach doesn't work. On 5 October 2026 a captured refresh token
+> signed in, but every Firestore read returned 403, most likely because MacroFactor
+> enforces Firebase App Check. Writes were never tried. See "Probe results" below.
+> MacroFactor's supported route is the `Log by JSON` action in
+> [MacroFactor/apple-shortcuts](https://github.com/MacroFactor/apple-shortcuts).
+
 A personal, unofficial client for the owner's **own** MacroFactor account. Exposes
 the owner's nutrition + workout data (read **and** write) through two surfaces
 over one shared core: a REST API and an MCP server.
 
 - **Repo:** `zsrobinson/macrofactor`
-- **Working branch:** `claude/adoring-ritchie-f7d8v3` (continues `claude/charming-sagan-9wv0ud`)
+- **Default branch:** `main`
 - **Scope:** personal use, the owner's own data, unofficial (MacroFactor has no public API).
 
 ---

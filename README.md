@@ -1,5 +1,11 @@
 # macrofactor
 
+> **Retired.** This approach doesn't work. On 5 October 2026 a captured refresh token
+> signed in, but every Firestore read returned 403, most likely because MacroFactor
+> enforces Firebase App Check. Writes were never tried. Details are in `HANDOFF.md`.
+> MacroFactor's supported route is the `Log by JSON` action in
+> [MacroFactor/apple-shortcuts](https://github.com/MacroFactor/apple-shortcuts).
+
 A personal, **unofficial** TypeScript client for your own [MacroFactor](https://macrofactorapp.com/) (by Stronger By Science) nutrition and workout account.
 
 It talks directly to the app's Firebase/Firestore backend (`sbs-diet-app`) over the REST API, and exposes that both as a small HTTP (REST) server and as an [MCP](https://modelcontextprotocol.io) server so you can read and write your own data from scripts or an LLM agent.
