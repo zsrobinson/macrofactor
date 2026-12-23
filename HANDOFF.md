@@ -5,7 +5,7 @@ the owner's nutrition + workout data (read **and** write) through two surfaces
 over one shared core: a REST API and an MCP server.
 
 - **Repo:** `zsrobinson/macrofactor`
-- **Working branch:** `claude/charming-sagan-9wv0ud`
+- **Default branch:** `main`
 - **Scope:** personal use, the owner's own data, unofficial (MacroFactor has no public API).
 
 ---
